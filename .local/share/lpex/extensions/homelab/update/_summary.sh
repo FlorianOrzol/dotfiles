@@ -120,3 +120,62 @@ function _summary_cell {
 
     printf '%b%-*s%b' "$color" "$width" "$value" "$FONT_RESET"
 }
+
+# --- summary_write_results ---
+# @desc_short  : Writes one last_update.json per target into its state dir on the share.
+# @usage       : summary_write_results
+# @notes       : Read by 'lpex homelab state check' — it flags every target whose last
+#                update did not succeed until the result is acknowledged ('state ack').
+#                Not called for dry-runs: they change nothing worth remembering.
+#                "degraded" in the post-reboot check is not counted as a failure — the
+#                failed units behind it are flagged by 'state check' on their own.
+# ==============================================================================
+function summary_write_results {
+    local label path_state_dir file_result timestamp_iso is_ok
+
+    # Golden rule: never touch a share path unless the share is mounted
+    if [[ -z "$PATH_SHARE_STATE" ]] || ! share_mounted; then
+        WARN "Share not mounted — update results not written to the share."
+        return 1
+    fi
+
+    timestamp_iso=$(date -u '+%Y-%m-%dT%H:%M:%SZ')    # one timestamp for the whole run
+
+    for label in "${SUMMARY_ORDER[@]}"; do
+        # Map the target label to its state directory (clients are keyed by PVE ID)
+        case "$label" in
+            host_*)     path_state_dir="${PATH_SHARE_STATE}/hosts/${label}" ;;
+            observer_*) path_state_dir="${PATH_SHARE_STATE}/observers/${label}" ;;
+            ct_*|vm_*)  path_state_dir="${PATH_SHARE_STATE}/clients/${label#*_}" ;;
+            *)          continue ;;
+        esac
+
+        # A failed or skipped update, a reboot that never finished or a device that
+        # no longer answers after its reboot is what needs attention
+        is_ok=true
+        case "${SUMMARY_UPDATE[$label]}" in FAILED*|skipped*|"not run") is_ok=false ;; esac
+        case "${SUMMARY_REBOOT[$label]}" in TIMEOUT*) is_ok=false ;; esac
+        case "${SUMMARY_CHECK[$label]}"  in "no answer") is_ok=false ;; esac
+
+        file_result="${path_state_dir}/last_update.json"
+        mkdir -p "$path_state_dir"
+
+        # Build the JSON with jq (safe quoting) and replace the file atomically
+        if ! ${CMD_JQ:-jq} -n \
+                --arg device   "$label" \
+                --arg ts       "$timestamp_iso" \
+                --argjson ok   "$is_ok" \
+                --arg before   "${SUMMARY_BEFORE[$label]}" \
+                --arg snapshot "${SUMMARY_SNAPSHOT[$label]}" \
+                --arg update   "${SUMMARY_UPDATE[$label]}" \
+                --arg reboot   "${SUMMARY_REBOOT[$label]}" \
+                --arg check    "${SUMMARY_CHECK[$label]}" \
+                --arg after    "${SUMMARY_AFTER[$label]}" \
+                --arg actor    "${USER}@$(cat /etc/hostname 2>/dev/null)" \
+                '{device:$device, timestamp:$ts, ok:$ok, before:$before, snapshot:$snapshot,
+                  update:$update, reboot:$reboot, check:$check, after:$after, actor:$actor}' \
+                > "${file_result}.tmp" || ! mv "${file_result}.tmp" "$file_result"; then
+            WARN "Could not write ${file_result}"
+        fi
+    done
+}

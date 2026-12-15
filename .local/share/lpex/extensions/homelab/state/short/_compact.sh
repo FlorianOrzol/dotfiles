@@ -57,7 +57,8 @@ function c_HA      { enter_column  5 "$@"; }   # HA        — HA state: on | of
 # @usage       : _action_compact
 # ================================================================================
 function _action_compact {
-    SECTION "HOMELAB STATUS   $(date '+%Y-%m-%d  %H:%M:%S')"
+    # Header off with --no-header
+    (( ARG_NO_HEADER )) || SECTION "HOMELAB STATUS   $(date '+%Y-%m-%d  %H:%M:%S')"
 
     _compact_section_devices     # per-device health row table
     _compact_section_clients     # per-client health row table (CTs + VMs)

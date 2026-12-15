@@ -157,6 +157,10 @@ function extension_start {
     summary_fill_after "${targets[@]}"
     summary_print
 
+    # Persist the per-target results on the share — 'state check' flags failed ones.
+    # A dry-run changed nothing, so it must not overwrite the last real result.
+    [[ -z "$ARG_DRY_RUN" ]] && summary_write_results
+
     # Propagate failure if any wake-up, update, reboot or restore failed.
     (( any_error )) && return 1
     return 0

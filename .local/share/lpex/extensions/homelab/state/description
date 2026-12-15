@@ -1,5 +1,6 @@
 Homelab status and monitoring commands
-Submodules: overview · dashboard · short · refresh · ha
+Submodules: check · ack · overview · dashboard · short · refresh · ha
+check shows only red flags (exit 1 while any are open), ack acknowledges them.
 overview/dashboard/short read status.json from the NFS share; refresh re-runs
 the collectors that write it, for every reachable device. ha shows the HA
 boot order (changes: 'setup ha').

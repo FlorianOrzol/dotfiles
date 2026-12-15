@@ -30,7 +30,7 @@ mcfly init fish | source
 # lpex is a custom script or tool (not standard).
 # key is an vaultwarden CLI tool in combination with pass and rbw, to easy handling of secrets in the terminal. 
 # For different vaultwarden connections, I use different extensions and need.
-abbr -a key 'RBW_PROFILE=vaultwarden key' 
+#abbr -a key 'RBW_PROFILE=vaultwarden key' 
 
 
 
@@ -66,10 +66,13 @@ alias _eza='eza --icons --color always --group-directories-first -M -h --git'
 alias vim='nvim'
 # Alias for 'google-chrome-stable': Launches Chrome with Wayland support.
 alias google-chrome-stable='/usr/bin/google-chrome-stable --enable-features=UseOzonePlatform --ozone-platform=x11'
-# 'x': Abbreviation for 'linux-helper -xd' (assuming -xd are specific flags for this helper).
-abbr -a x 'linux-helper -xd'
 # 'p': Abbreviation for 'keys get -c' to securely get a password from the password manager and copy to clipboard.
 abbr -a p 'keys get -c'
+# 'cl': claude: open claude in manuals
+function cl --description "Open claude in manuals"
+	cd ~/Dokumente/manuals
+	claude $argv
+end
 
 abbr -a hl 'lpex homelab'
 
