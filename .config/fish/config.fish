@@ -17,6 +17,8 @@
 set -gx EDITOR nvim
 # Define the default visual editor, often used for operations like 'git commit'.
 set -gx VISUAL nvim
+# Add ~/.local/bin to PATH; SDDM used to do this via ~/.profile, the tty login does not.
+fish_add_path -g ~/.local/bin
 
 # Initialize external tools and their shell integrations
 # zoxide: A smarter `cd` command that learns your habits and allows quick directory navigation.
@@ -128,6 +130,15 @@ end
 # the exit code of the previously run command. Useful for prompt customization.
 function save_status --on-event fish_postexec
     set -g last_status $status
+end
+
+# Start Hyprland right after the getty autologin on tty1 (replaces SDDM).
+# Only in the login shell on VT 1 and only if no compositor is running yet.
+if status is-login
+    and test "$XDG_VTNR" = 1
+    and not set -q WAYLAND_DISPLAY
+    # Without exec: if Hyprland exits or crashes, the shell on tty1 stays usable.
+    start-hyprland
 end
 
 
