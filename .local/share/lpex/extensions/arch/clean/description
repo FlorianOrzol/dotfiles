@@ -1,0 +1,10 @@
+Clean the caches of pacman, yay, npm, uv, pip and go — once or automatically
+  lpex arch clean                  show sizes, then ask per package manager
+  lpex arch clean --setup          install missing tools, clean after every update
+  lpex arch clean --status         sizes and state of the automatic cleaning
+Only downloaded and built files are deleted, installed programs stay untouched —
+a package manager downloads again what it needs.
+pacman and yay keep the two newest versions of every package (downgrade possible).
+After --setup a pacman hook cleans the pacman cache after every pacman run (root).
+The other caches are cleaned at the end of 'lpex arch update', only above 2 GB each.
+--only <manager...> limits the run, 'lpex -s arch clean' only shows the commands.
