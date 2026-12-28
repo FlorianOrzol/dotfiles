@@ -1,0 +1,6 @@
+Save settings, lpex and documentation of this PC to the share
+  lpex arch backup                 save now
+  lpex arch backup --setup         save every day automatically (user timer)
+  lpex arch backup --status        list the saved archives
+host_3 fetches the share every night and keeps older versions (up to one year).
+SSH keys, API keys and the password manager are left out on purpose.

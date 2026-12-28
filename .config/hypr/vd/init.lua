@@ -1,8 +1,8 @@
 -- ==============================================================================
 -- @meta_name        : vd/init.lua
 -- @meta_author      : Florian Orzol
--- @meta_version     : 2.0.0
--- @meta_date        : 2026-08-10
+-- @meta_version     : 2.0.1
+-- @meta_date        : 2026-12-28
 --
 -- @desc_short       : Public API of the virtual-desktop engine.
 -- @desc_detailed    : Bundles the submodules into one flat table that keybinds
@@ -31,7 +31,7 @@ local status    = require("vd.status")
 -- ==============================================================================
 
 -- How long the overview notification of VD.show stays on screen, in ms.
-local TIMEOUT_SHOW = 4000
+local TIMEOUT_SHOW = 5000
 
 local M = {}
 

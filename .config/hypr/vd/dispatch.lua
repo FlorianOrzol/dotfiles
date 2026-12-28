@@ -1,8 +1,8 @@
 -- ==============================================================================
 -- @meta_name        : vd/dispatch.lua
 -- @meta_author      : Florian Orzol
--- @meta_version     : 1.0.0
--- @meta_date        : 2026-08-09
+-- @meta_version     : 1.0.1
+-- @meta_date        : 2026-12-28
 --
 -- @desc_short       : Thin wrappers around the Hyprland dispatchers used by the
 -- @desc_short       : virtual-desktop engine.
@@ -25,10 +25,10 @@ local M = {}
 -- ==============================================================================
 
 -- Duration of engine notifications in milliseconds.
-local TIMEOUT_NOTIFICATION = 1500
+local TIMEOUT_NOTIFICATION = 2100
 
 -- Duration of the transient switch feedback; shorter, it appears constantly.
-local TIMEOUT_TRANSIENT = 1200
+local TIMEOUT_TRANSIENT = 1800
 
 -- Handle of the last transient notification, so the next one can replace it.
 local notification_transient = nil
@@ -122,7 +122,7 @@ end
 -- @desc_short       : Shows an on-screen message.
 -- @usage            : notify("desktop 11 . gaming") / notify(text, 5000)
 -- @parameter        : text     | string      | Message to display.
--- @parameter        : duration | integer|nil | Milliseconds; default 1500.
+-- @parameter        : duration | integer|nil | Milliseconds; default 2100.
 -- ==============================================================================
 function M.notify(text, duration)
     -- On-screen output is the only channel that reaches the user: there is no
