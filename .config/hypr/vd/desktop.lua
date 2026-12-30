@@ -1,8 +1,8 @@
 -- ==============================================================================
 -- @meta_name        : vd/desktop.lua
 -- @meta_author      : Florian Orzol
--- @meta_version     : 1.0.0
--- @meta_date        : 2026-08-09
+-- @meta_version     : 1.1.0
+-- @meta_date        : 2026-12-28
 --
 -- @desc_short       : Switching, creating and cycling of virtual desktops.
 -- @desc_detailed    : A virtual desktop is one workspace per role monitor shown
@@ -11,7 +11,7 @@
 --
 -- @req_modules      : vd.config, vd.state, vd.query, vd.dispatch, vd.label, vd.render
 -- @exports          : switch, cycle, toggle_hidden, create, create_with_window,
--- @exports          : move_window_to, move_window_cycle
+-- @exports          : move_window_to, move_window_cycle, focus_window
 --
 -- @notes            : A monitor that currently shows its shared workspace is
 -- @notes            : skipped during a switch — the shared workspace is the same
@@ -204,6 +204,49 @@ function M.move_window_cycle(step)
     end
 
     return M.move_window_to(id_target)
+end
+
+-- ==============================================================================
+-- --- Jumping to a Window ---
+-- ==============================================================================
+
+-- --- focus_window ---
+-- @desc_short       : Shows the desktop a window lives on and focuses the window.
+-- @usage            : focus_window("0x555e2c818580")
+-- @parameter        : address | string | Window address as reported by hyprctl.
+-- @returns          : boolean | false when the window no longer exists.
+-- ==============================================================================
+function M.focus_window(address)
+    local selector = "address:" .. address
+    local window   = hl.get_window(selector)
+
+    -- The window may have been closed since it was listed.
+    if not window or not window.workspace then
+        return false
+    end
+
+    local id_workspace               = window.workspace.id
+    local id_vd, name_role, number_ws = config.decode(id_workspace)
+
+    if id_vd then
+        -- Remember the slot first, so the switch restores exactly this view.
+        state.remember_slot(id_vd, name_role, number_ws)
+
+        -- Other monitors only have to follow when the desktop really changes.
+        if id_vd ~= query.current_desktop() then
+            M.switch(id_vd)
+        end
+    end
+
+    -- Show the workspace explicitly: it may be shared, or its monitor may have
+    -- been skipped above because it is parked on its shared workspace.
+    local name_role_target = config.role_of_workspace(id_workspace)
+    if name_role_target then
+        dispatch.show_workspace(query.monitor_of_role(name_role_target), id_workspace)
+    end
+
+    dispatch.focus_window(selector)
+    return true
 end
 
 -- ==============================================================================

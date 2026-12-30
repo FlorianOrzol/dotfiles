@@ -1,0 +1,6606 @@
+{
+  "serial": "ZK7pv/QzeQ3W",
+  "title": "FO_LINUX_GERMAN",
+  "created": "2026-10-10 04:58:52 UTC",
+  "layers": [
+    {
+      "title": "Basic",
+      "keys": [
+        {
+          "tap": {
+            "code": "KC_ESCAPE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "KC_1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_TAB",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "KC_Q",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_W",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_E",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_R",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_T",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_DELETE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "KC_A",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_S",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_D",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_G",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "KC_Z",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_X",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_C",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_V",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_B",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_CTRL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "CW_TOGG",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_GUI",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_ALT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "LM",
+            "layer": 9,
+            "modifier": "MOD_LGUI",
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "MO",
+            "layer": 3,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "MO",
+            "layer": 4,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "LM",
+            "layer": 8,
+            "modifier": "MOD_LGUI",
+            "modifiers": []
+          },
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_M",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftGui"
+            ]
+          },
+          "hold": null,
+          "label": "Mute",
+          "color": "#00A4FF"
+        },
+        {
+          "tap": {
+            "code": "KC_6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_7",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_8",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_9",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_0",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "MO",
+            "layer": 5,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#FF0000"
+        },
+        {
+          "tap": {
+            "code": "KC_U",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftGui"
+            ]
+          },
+          "hold": null,
+          "label": "Vol +",
+          "color": "#00A4FF"
+        },
+        {
+          "tap": {
+            "code": "KC_Y",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_U",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_I",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_O",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_P",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_BSPC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "KC_L",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftGui"
+            ]
+          },
+          "hold": null,
+          "label": "Vol-",
+          "color": "#00A4FF"
+        },
+        {
+          "tap": {
+            "code": "KC_H",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_J",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_K",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_L",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "DE_PLUS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_ENTER",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "KC_N",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_M",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_COMMA",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_DOT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "DE_MINS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_RIGHT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_RIGHT_ALT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#1A1A1A"
+        },
+        {
+          "tap": {
+            "code": "TO",
+            "layer": 4,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#1A1A1A"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_RIGHT_CTRL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0092FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "LM",
+            "layer": 6,
+            "modifier": "MOD_LGUI",
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_PSCR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#1A1A1A"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "MO",
+            "layer": 2,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_SPACE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "title": "oneHand",
+      "keys": [
+        {
+          "tap": {
+            "code": "KC_ESCAPE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_TAB",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "DE_Z",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "DE_Y",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_DELETE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_RIGHT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_CTRL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT_GUI",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_ALT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "MO",
+            "layer": 6,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_SPACE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_ENTER",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_BSPC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FF34"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "TO",
+            "layer": 0,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        }
+      ]
+    },
+    {
+      "title": "symbols",
+      "keys": [
+        {
+          "tap": {
+            "code": "KC_ESCAPE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "DE_PARA",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_AT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_DLR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_EURO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_QUOT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_DQOT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_DELETE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "DE_AE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "DE_SS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_AMPR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_PIPE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_TILD",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#77FF00"
+        },
+        {
+          "tap": {
+            "code": "DE_LESS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_LCBR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_LBRC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_LPRN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#002BFF"
+        },
+        {
+          "tap": {
+            "code": "DE_SLSH",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_CTRL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#74FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT_GUI",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#74FF00"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_ALT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#74FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "DE_GRV",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_ACUT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F7",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F8",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F9",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F10",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F11",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F12",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "DE_PARA",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_UE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_PERC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_OE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_CIRC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_BSPC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "DE_QST",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_EXLM",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_EQL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_ASTR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_HASH",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_ENTER",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "DE_BSLS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_RPRN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_RBRC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_RCBR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "DE_MORE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_RIGHT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_RIGHT_ALT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_RIGHT_CTRL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "title": "move+Fn",
+      "keys": [
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_PAGE_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_PSCR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#D07FFF"
+        },
+        {
+          "tap": {
+            "code": "KC_PSCR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": {
+            "code": "KC_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "DE_Z",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": {
+            "code": "DE_Y",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_HOME",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_RIGHT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_END",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_PGDN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F7",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F8",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F9",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F10",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F11",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F12",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_RIGHT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#00FFD6"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_HOME",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": {
+            "code": "KC_PGDN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": {
+            "code": "KC_PAGE_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": {
+            "code": "KC_END",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#EEFF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#00EDFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "title": "Numpad",
+      "keys": [
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NUM",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_BSPC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_9",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_8",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_7",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "DE_SLSH",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_ENTER",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "DE_PLUS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_KP_6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "DE_ASTR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_SPACE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "DE_MINS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_KP_3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "DE_EQL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_COMMA",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_DOT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_KP_0",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NUM",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_7",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_8",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_9",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "DE_SLSH",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_BSPC",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "DE_ASTR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_KP_4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "DE_PLUS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_ENTER",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "DE_EQL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_KP_1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "DE_MINS",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_SPACE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "KC_KP_0",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_DOT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_COMMA",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        },
+        {
+          "tap": {
+            "code": "KC_NO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#000000"
+        }
+      ]
+    },
+    {
+      "title": "keyboard",
+      "keys": [
+        {
+          "tap": {
+            "code": "QK_BOOT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF0000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "EE_CLR",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC1D1D"
+        },
+        {
+          "tap": {
+            "code": "MAGIC_TOGGLE_NKRO",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC1D1D"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_TOG",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "QK_DYNAMIC_TAPPING_TERM_PRINT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_SPI",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_SPD",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_VAI",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_VAD",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_HUI",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_HUD",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_SAI",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_SAD",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_SLD",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "RGB_MODE_FORWARD",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_AUDIO_MUTE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_SYSTEM_SLEEP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC821D"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "MAC_MISSION_CONTROL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CCFF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC821D"
+        },
+        {
+          "tap": {
+            "code": "KC_AUDIO_VOL_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_AUDIO_VOL_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "AS_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "AS_OFF",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "AS_ON",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "AS_TOGG",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "AS_RPT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "AS_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "title": "tillingW",
+      "keys": [
+        {
+          "tap": {
+            "code": "KC_X",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF0000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_X",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_E",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_L",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_T",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_B",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_R",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_S",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_P",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_RIGHT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_N",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_T",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_C",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_M",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_B",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_U",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_X",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_S",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_R",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_B",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_T",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_L",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_E",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_X",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftCtrl"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_P",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_RIGHT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_N",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_M",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_C",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_T",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_U",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_B",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_X",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF0000"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "title": "Gaming",
+      "keys": [
+        {
+          "tap": {
+            "code": "KC_ESCAPE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_TAB",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_I",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_Q",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_W",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FF34"
+        },
+        {
+          "tap": {
+            "code": "KC_E",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_R",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_T",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_G",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_A",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FF34"
+        },
+        {
+          "tap": {
+            "code": "KC_S",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FF34"
+        },
+        {
+          "tap": {
+            "code": "KC_D",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00FF34"
+        },
+        {
+          "tap": {
+            "code": "KC_F",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "DE_Z",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_CTRL",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "DE_Y",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_X",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_C",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_V",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_B",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "OSM",
+            "layer": null,
+            "modifier": "MOD_LSFT",
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_K",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_H",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_M",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_N",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_ENTER",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_SPACE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT_ALT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_L",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_M",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftGui"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_U",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftGui"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_L",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftGui"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F7",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F8",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F9",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F10",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F11",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": {
+            "code": "KC_F12",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "TO",
+            "layer": 0,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "title": "Shortcut",
+      "keys": [
+        {
+          "tap": null,
+          "hold": null,
+          "label": "Programs",
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_D",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BA21"
+        },
+        {
+          "tap": {
+            "code": "KC_T",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BA21"
+        },
+        {
+          "tap": {
+            "code": "KC_G",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BA21"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_D",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BA21"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": "Audio",
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_O",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_M",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_L",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": {
+            "code": "KC_U",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_I",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#0077FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": "Passwort",
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_G",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_P",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_P",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": "Screenshot",
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_S",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_S",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "KC_S",
+            "layer": null,
+            "modifier": null,
+            "modifiers": [
+              "leftAlt",
+              "leftCtrl",
+              "leftShift"
+            ]
+          },
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": {
+            "code": "TO",
+            "layer": 7,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "TO",
+            "layer": 4,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#00BB77"
+        },
+        {
+          "tap": {
+            "code": "TO",
+            "layer": 1,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#FFFFFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        }
+      ]
+    },
+    {
+      "title": "Hyprland",
+      "keys": [
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_ESCAPE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": "#FF3300"
+        },
+        {
+          "tap": {
+            "code": "KC_F1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F5",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F6",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_1",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#D07FFF"
+        },
+        {
+          "tap": {
+            "code": "KC_2",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#D07FFF"
+        },
+        {
+          "tap": {
+            "code": "KC_3",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#D07FFF"
+        },
+        {
+          "tap": {
+            "code": "KC_4",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#D07FFF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": {
+            "code": "KC_LEFT_SHIFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_LEFT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_DOWN",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#D07FFF"
+        },
+        {
+          "tap": {
+            "code": "KC_UP",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#D07FFF"
+        },
+        {
+          "tap": {
+            "code": "KC_RIGHT",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": {
+            "code": "KC_F7",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F8",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F9",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F10",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F11",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_F12",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#CC00FF"
+        },
+        {
+          "tap": {
+            "code": "KC_SPACE",
+            "layer": null,
+            "modifier": null,
+            "modifiers": []
+          },
+          "hold": null,
+          "label": null,
+          "color": "#04FF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": "#F7FF00"
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        },
+        {
+          "tap": null,
+          "hold": null,
+          "label": null,
+          "color": null
+        }
+      ]
+    }
+  ]
+}

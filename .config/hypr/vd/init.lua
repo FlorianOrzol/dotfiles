@@ -1,7 +1,7 @@
 -- ==============================================================================
 -- @meta_name        : vd/init.lua
 -- @meta_author      : Florian Orzol
--- @meta_version     : 2.0.1
+-- @meta_version     : 2.1.0
 -- @meta_date        : 2026-12-28
 --
 -- @desc_short       : Public API of the virtual-desktop engine.
@@ -59,6 +59,9 @@ M.move_window_to = desktop.move_window_to
 
 -- Move the active window to the next/previous active desktop and follow it.
 M.move_window_cycle = desktop.move_window_cycle
+
+-- Show the desktop of window <address> and focus it (used by the overview).
+M.focus_window = desktop.focus_window
 
 -- ==============================================================================
 -- --- Slot Actions (on the focused monitor) ---

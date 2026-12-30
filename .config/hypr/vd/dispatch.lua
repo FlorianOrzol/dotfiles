@@ -1,7 +1,7 @@
 -- ==============================================================================
 -- @meta_name        : vd/dispatch.lua
 -- @meta_author      : Florian Orzol
--- @meta_version     : 1.0.1
+-- @meta_version     : 1.1.0
 -- @meta_date        : 2026-12-28
 --
 -- @desc_short       : Thin wrappers around the Hyprland dispatchers used by the
@@ -11,7 +11,8 @@
 -- @desc_detailed    : and API quirks are fixed in exactly one place.
 --
 -- @exports          : show_workspace, focus_monitor, focus_workspace,
--- @exports          : move_window_to_workspace, rename_workspace, notify
+-- @exports          : move_window_to_workspace, rename_workspace, notify,
+-- @exports          : notify_transient, focus_window
 --
 -- @notes            : show_workspace prefers HL.Monitor:set_workspace because it
 -- @notes            : changes a monitor without stealing focus. That method is
@@ -93,6 +94,15 @@ end
 -- ==============================================================================
 -- --- Window and Naming Actions ---
 -- ==============================================================================
+
+-- --- focus_window ---
+-- @desc_short       : Focuses a window, wherever it is.
+-- @usage            : focus_window("address:0x555e2c818580")
+-- @parameter        : selector | string | Hyprland window selector.
+-- ==============================================================================
+function M.focus_window(selector)
+    hl.dispatch(hl.dsp.focus({ window = selector }))
+end
 
 -- --- move_window_to_workspace ---
 -- @desc_short       : Moves the active window to a workspace, keeping focus.

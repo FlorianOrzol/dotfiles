@@ -68,6 +68,12 @@ hl.bind(MOD .. " + M",            hl.dsp.layout("cyclenext"))
 hl.bind(MOD .. " + T",            hl.dsp.window.bring_to_top())
 hl.bind(MOD .. " + F",            hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
 
+-- Overview of all windows; drawn by desktop/overview in quickshell.
+hl.bind(MOD .. " + W", hl.dsp.global("quickshell:overview"))
+
+-- Key layout of the Moonlander; drawn by desktop/keyboard in quickshell.
+hl.bind(MOD_ALT .. " + K", hl.dsp.global("quickshell:keyboard"))
+
 -- Grouping: turn the selection into browser-like tabs and walk through them.
 hl.bind(MOD .. " + G",         hl.dsp.group.toggle())
 hl.bind(MOD .. " + Tab",       hl.dsp.group.next())
