@@ -72,7 +72,7 @@ alias google-chrome-stable='/usr/bin/google-chrome-stable --enable-features=UseO
 abbr -a p 'keys get -c'
 # 'cl': claude: open claude in manuals
 function cl --description "Open claude in manuals"
-	cd ~/Dokumente/manuals
+	cd ~/ai-manuals
 	claude $argv
 end
 

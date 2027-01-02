@@ -26,7 +26,7 @@ function _script_show_help {
     # Prefer the device's own copy, any client copy otherwise (hosts/observers have none)
     file_helpers="${path_mirror}/opt/homelab/bin/script_helpers.sh"
     if [[ ! -f "$file_helpers" ]]; then
-        file_helpers=$(find "${PATH_EXTENSION_DATA}/mirror" -path '*/opt/homelab/bin/script_helpers.sh' 2>/dev/null | head -1)
+        file_helpers=$(find "${PATH_EXTENSION_CONFIG}/mirror" -path '*/opt/homelab/bin/script_helpers.sh' 2>/dev/null | head -1)
     fi
 
     # Without any renderer the raw header is still better than nothing

@@ -14,8 +14,8 @@ function extension_start() {
         return 1
     fi
     
-    local tracker_file="$PATH_EXTENSION_DATA/private_tracked.txt"
-    local exclude_file="$PATH_EXTENSION_DATA/private_excluded.txt"
+    local tracker_file="$PATH_EXTENSION_CONFIG/private_tracked.txt"
+    local exclude_file="$PATH_EXTENSION_CONFIG/private_excluded.txt"
 
     # 2. Iterate and Process
     for target in "${target_files[@]}"; do

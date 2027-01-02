@@ -33,8 +33,8 @@ function extension_start() {
     process_repo() {
         local repo_type="$1"
         local git_dir="$2"
-        local tracker_file="$PATH_EXTENSION_DATA/${repo_type}_tracked.txt"
-        local exclude_file="$PATH_EXTENSION_DATA/${repo_type}_excluded.txt"
+        local tracker_file="$PATH_EXTENSION_CONFIG/${repo_type}_tracked.txt"
+        local exclude_file="$PATH_EXTENSION_CONFIG/${repo_type}_excluded.txt"
         
         output --section "Syncing ${repo_type^} Repo"
         

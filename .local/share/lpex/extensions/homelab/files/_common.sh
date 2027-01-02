@@ -25,7 +25,7 @@ function parse_mirror_path {
     local -n _pmp_type="$2"
     local -n _pmp_device="$3"
     local -n _pmp_remote="$4"
-    local mirror_root="${PATH_EXTENSION_DATA}/mirror/"
+    local mirror_root="${PATH_EXTENSION_CONFIG}/mirror/"
 
     # Strip the mirror root prefix to obtain the relative path.
     local rel="${full_path#"$mirror_root"}"

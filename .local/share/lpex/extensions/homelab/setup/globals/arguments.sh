@@ -11,7 +11,7 @@
 # @actions          : --edit | --fetch | --push
 #
 # @notes            : Manages the global homelab variable file (homelab.conf).
-#                     Desktop path : ${PATH_EXTENSION_DATA}/config.conf
+#                     Desktop path : ${PATH_EXTENSION_CONFIG}/config.conf
 #                     Device path  : /opt/homelab/homelab.conf
 #
 #                     --edit   : Opens local config.conf in $EDITOR (no device needed).

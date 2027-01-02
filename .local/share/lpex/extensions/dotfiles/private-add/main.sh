@@ -10,8 +10,8 @@ function extension_start() {
     # 1. Resolve Targets
     local target_files=("${ARG_FILES[@]}")
     
-    local tracker_file="$PATH_EXTENSION_DATA/private_tracked.txt"
-    mkdir -p "$PATH_EXTENSION_DATA"
+    local tracker_file="$PATH_EXTENSION_CONFIG/private_tracked.txt"
+    mkdir -p "$PATH_EXTENSION_CONFIG"
 
     # 2. Iterate and Process Targets
     for target in "${target_files[@]}"; do

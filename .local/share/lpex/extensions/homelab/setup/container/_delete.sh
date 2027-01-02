@@ -155,7 +155,7 @@ function _delete_cleanup {
     local container_id="$1"
     local host="$2"
     local ha_member="$3"
-    local mirror_dir="${PATH_EXTENSION_DATA}/mirror/client/ct/${container_id}"
+    local mirror_dir="${PATH_EXTENSION_CONFIG}/mirror/client/ct/${container_id}"
 
     # 1. HA boot order + per-CT watcher state — only for containers that were HA-managed
     if (( ha_member )); then

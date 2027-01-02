@@ -80,7 +80,7 @@ function _push_collect_all_devices {
     while IFS= read -r dir; do
         subtype="$(basename "$(dirname "$dir")")"
         return_push_collect_all_devices+=("${subtype}_$(basename "$dir")")
-    done < <(find "${PATH_EXTENSION_DATA}/mirror/client" -mindepth 2 -maxdepth 2 -type d 2>/dev/null | sort)
+    done < <(find "${PATH_EXTENSION_CONFIG}/mirror/client" -mindepth 2 -maxdepth 2 -type d 2>/dev/null | sort)
 
     # Abort when nothing was collected — no configured devices and no client mirrors.
     if (( ${#return_push_collect_all_devices[@]} == 0 )); then

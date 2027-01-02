@@ -84,7 +84,7 @@ function action_fetch {
     esac
 
     # Build the full local mirror path for the selected remote file.
-    mirror_path="${PATH_EXTENSION_DATA}/mirror/${mirror_dir}${selected_file}"
+    mirror_path="${PATH_EXTENSION_CONFIG}/mirror/${mirror_dir}${selected_file}"
     local_dir="$(dirname "$mirror_path")"
 
     # Split remote path for tar -C usage.

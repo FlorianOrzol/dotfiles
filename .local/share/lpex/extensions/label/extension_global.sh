@@ -8,7 +8,7 @@
 # @desc_short       : Shared printer and project helpers for all label recipes.
 # @desc_detailed    : Auto-sourced by LPEX for every 'label' submodule and by the
 # @desc_detailed    : fish completion. All configurable values come from
-# @desc_detailed    : ~/.local/state/lpex/data/label/config.conf.
+# @desc_detailed    : ~/.config/lpex/label/config.conf.
 #
 # @req_packages     : glabels, cups (lp, lpstat, lpoptions)
 # @config_env       : PRINTER_LABEL, PATH_LABEL_PROJECTS, LABEL_MEDIA_DEFAULT

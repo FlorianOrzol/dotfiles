@@ -19,4 +19,4 @@ Manage all git repositories (public & private) with $HOME as work tree.
 Without --path a repository is a home repository (work tree $HOME, tracked roots);
 with --path it is a project repository (own folder, whole folder tracked, own .gitignore).
 Branch = area name (public | private); import keeps the server's branch. Servers: lpex --config mgit
-Data: ~/.local/state/lpex/data/mgit/ (git dirs in repos/ are never tracked)
+Lists: ~/.config/lpex/mgit/ · git dirs: ~/.local/state/lpex/mgit/repos/ (never tracked)

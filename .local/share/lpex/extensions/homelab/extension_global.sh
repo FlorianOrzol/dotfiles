@@ -415,10 +415,10 @@ function resolve_device_to_mirror_path {
     local path
     if _is_unified_mirror_type "$type"; then
         # Unified types share one mirror directory — no per-device subdirectory.
-        path="${PATH_EXTENSION_DATA}/mirror/${mirror_dir}"
+        path="${PATH_EXTENSION_CONFIG}/mirror/${mirror_dir}"
     else
         # Per-device types have individual subdirectories keyed by device name/ID.
-        path="${PATH_EXTENSION_DATA}/mirror/${mirror_dir}/${name}"
+        path="${PATH_EXTENSION_CONFIG}/mirror/${mirror_dir}/${name}"
     fi
 
     # Abort if the mirror directory does not exist — nothing to push.
@@ -1614,7 +1614,7 @@ export -f get_hosts get_observers get_nodes get_containers get_vms get_ha_client
 export -f get_cmd_devices get_cmd_aliases get_cmd_alias_devices get_cmd_alias_placeholders
 export -f _is_unified_mirror_type get_client_mirror_dir resolve_device_to_mirror_path
 export -f get_cmd_device_scripts _script_header_field
-export PATH_EXTENSION_DATA
+export PATH_EXTENSION_CONFIG PATH_EXTENSION_DATA
 export FILE_CMDS_DB TABLE_CMDS
 # PORT_/TIMEOUT_/THRESHOLD_ cover share_reachable's config (homelab_functions.sh) — extend
 # this list whenever a new --option-cmd needs another config.conf variable in its subshell.

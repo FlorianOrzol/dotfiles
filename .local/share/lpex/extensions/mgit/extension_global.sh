@@ -23,8 +23,9 @@
 # @config_env       : SERVER_<KEY>_OWNER_IS_ORG | 1 = create in organisation, 0 = in user account
 # @config_env       : SERVER_<KEY>_TOKEN_CMD    | Command printing the API token (empty = prompt)
 #
-# @notes            : Data zone layout ($PATH_EXTENSION_DATA = ~/.local/state/lpex/data/mgit):
+# @notes            : State zone ($PATH_EXTENSION_STATE = ~/.local/state/lpex/mgit):
 # @notes            :   repos/<area>/<repo>/      git dir (excluded from every scan)
+# @notes            : Config zone ($PATH_EXTENSION_CONFIG = ~/.config/lpex/mgit):
 # @notes            :   <area>/<repo>.remotes     remote URLs, first = fetch, all = push (registry)
 # @notes            :   <area>/<repo>.tracked     tracked roots relative to $HOME
 # @notes            :   <area>/<repo>.excluded    paths inside tracked roots kept out
@@ -42,17 +43,20 @@ function _mgit_globals {
     declare -g CMD_GIT="/usr/bin/git"                                   # git binary
     declare -g CMD_CURL="/usr/bin/curl"                                 # HTTP client for the server APIs
     declare -g CMD_JQ="/usr/bin/jq"                                     # JSON parser for API answers
-    declare -g PATH_MGIT_DATA="${PATH_EXTENSION_DATA:-$HOME/.local/state/lpex/data/mgit}"   # data zone of the extension
-    declare -g PATH_MGIT_REPOS="${PATH_MGIT_DATA}/repos"                # git dirs: repos/<area>/<repo>
+    declare -g PATH_MGIT_CONFIG="${PATH_EXTENSION_CONFIG:-$HOME/.config/lpex/mgit}"   # lists and settings
+    declare -g PATH_MGIT_REPOS="${PATH_EXTENSION_STATE:-$HOME/.local/state/lpex/mgit}/repos"   # git dirs: repos/<area>/<repo>
     declare -g RELPATH_MGIT_REPOS="${PATH_MGIT_REPOS#"$HOME"/}"         # same, relative to the work tree
-    declare -g PATH_MGIT_SYSTEM="${PATH_MGIT_DATA}/system"              # sources of root-owned files
-    declare -g FILE_MGIT_SYSTEM_LIST="${PATH_MGIT_DATA}/system.list"    # target, mode, owner, validator per line
+    declare -g PATH_MGIT_SYSTEM="${PATH_MGIT_CONFIG}/system"              # sources of root-owned files
+    declare -g FILE_MGIT_SYSTEM_LIST="${PATH_MGIT_CONFIG}/system.list"    # target, mode, owner, validator per line
     declare -g THRESHOLD_FILE_SIZE_KB=1024                              # larger public files need a confirmation
     declare -ga MGIT_AREAS=("public" "private")                         # all areas — also the branch names
     declare -gA MGIT_TOKENS=()                                          # API tokens fetched during this run
 
     # Paths never allowed in a public repo (extended regex against the $HOME-relative path)
     declare -ga PATTERNS_DENY_PATH=(
+        '(^|/)\.config/lpex/'
+        '(^|/)\.local/share/lpex/data/'
+        '(^|/)\.local/state/lpex/'
         '(^|/)\.ssh/'
         '(^|/)\.gnupg/'
         '(^|/)\.password-store/'
@@ -903,7 +907,7 @@ function mgit_repo_names {
     local file_remotes
 
     # Every registered repository owns a .remotes file named after it
-    for file_remotes in "${PATH_MGIT_DATA}/${area}"/*.remotes; do
+    for file_remotes in "${PATH_MGIT_CONFIG}/${area}"/*.remotes; do
         # The unmatched glob stays literal when the area is empty
         [[ -e "$file_remotes" ]] || continue
         basename "$file_remotes" .remotes
@@ -928,7 +932,7 @@ function _mgit_file_list {
     local area="$1"
     local repo="$2"
     local kind="$3"
-    echo "${PATH_MGIT_DATA}/${area}/${repo}.${kind}"
+    echo "${PATH_MGIT_CONFIG}/${area}/${repo}.${kind}"
 }
 
 # --- _mgit_git ---
@@ -1077,7 +1081,7 @@ function _mgit_register {
     local branch="$4"
     shift 4
 
-    mkdir -p "${PATH_MGIT_DATA}/${area}"
+    mkdir -p "${PATH_MGIT_CONFIG}/${area}"
     # One URL per line, the first one is the fetch source
     printf '%s\n' "$@" > "$(_mgit_file_list "$area" "$repo" remotes)"
 
@@ -1803,7 +1807,7 @@ function mgit_server_repo_names {
     local server type_server owner name_repo
 
     # The bash -c subshell of --option-cmd knows no config — load it here
-    source "${PATH_MGIT_DATA}/config.conf" 2>/dev/null || return 0
+    source "${PATH_MGIT_CONFIG}/config.conf" 2>/dev/null || return 0
 
     # Ask every token-free server for its repositories
     for server in ${!var_servers}; do
@@ -1813,7 +1817,7 @@ function mgit_server_repo_names {
         # Short timeout — completion must stay responsive offline
         while IFS= read -r name_repo; do
             # Registered repositories are no import candidates
-            [[ -f "${PATH_MGIT_DATA}/${area}/${name_repo}.remotes" ]] || echo "$name_repo"
+            [[ -f "${PATH_MGIT_CONFIG}/${area}/${name_repo}.remotes" ]] || echo "$name_repo"
         done < <(/usr/bin/curl -s --max-time 3 "https://api.github.com/users/${owner}/repos?per_page=100" | /usr/bin/jq -r '.[].name' 2>/dev/null)
     done
 }
@@ -2041,4 +2045,4 @@ function _mgit_server_delete {
 # variables exist there.
 # ==============================================================================
 export -f mgit_repo_names mgit_server_repo_names _mgit_server_var
-export PATH_MGIT_DATA
+export PATH_MGIT_CONFIG

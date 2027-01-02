@@ -4,8 +4,8 @@ function extension_start() {
     
     show_lists() {
         local type="$1"
-        local tracker="$PATH_EXTENSION_DATA/${type}_tracked.txt"
-        local excluded="$PATH_EXTENSION_DATA/${type}_excluded.txt"
+        local tracker="$PATH_EXTENSION_CONFIG/${type}_tracked.txt"
+        local excluded="$PATH_EXTENSION_CONFIG/${type}_excluded.txt"
         
         output --subsection "${type^^} TRACKING LIST"
         if [[ -f "$tracker" ]] && [[ -s "$tracker" ]]; then

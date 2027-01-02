@@ -18,13 +18,13 @@ SSH_OPTS="-o StrictHostKeyChecking=no -o ConnectTimeout=10"  # common SSH flags
 # @desc_short  : Validates that exactly one action is given, then routes to it.
 # ==============================================================================
 function extension_start {
-    # PATH_EXTENSION_DATA is set by the LPEX auto-loader after main.sh is sourced,
+    # PATH_EXTENSION_CONFIG is set by the LPEX auto-loader after main.sh is sourced,
     # so path-dependent variables must be assigned here, not at file scope.
-    FILE_LOCAL_CONF="${PATH_EXTENSION_DATA}/config.conf"
-    FILE_LOCAL_FUNCTIONS="${PATH_EXTENSION_DATA}/homelab_functions.sh"
+    FILE_LOCAL_CONF="${PATH_EXTENSION_CONFIG}/config.conf"
+    FILE_LOCAL_FUNCTIONS="${PATH_EXTENSION_CONFIG}/homelab_functions.sh"
     # Source of truth for global config — unified observer mirror, no per-device subdirectory.
-    FILE_OBSERVER_LEADER_HOMELAB_CONF="${PATH_EXTENSION_DATA}/mirror/observer/opt/homelab/homelab.conf"
-    FILE_OBSERVER_LEADER_HOMELAB_FUNCTIONS="${PATH_EXTENSION_DATA}/mirror/observer/opt/homelab/homelab_functions.sh"
+    FILE_OBSERVER_LEADER_HOMELAB_CONF="${PATH_EXTENSION_CONFIG}/mirror/observer/opt/homelab/homelab.conf"
+    FILE_OBSERVER_LEADER_HOMELAB_FUNCTIONS="${PATH_EXTENSION_CONFIG}/mirror/observer/opt/homelab/homelab_functions.sh"
 
     local action_count=0
 
@@ -146,7 +146,7 @@ function action_push {
 # ==============================================================================
 function _sync_mirrors {
     # Sync global config files from unified observer mirror to unified host mirror.
-    local host_mirror="${PATH_EXTENSION_DATA}/mirror/host/opt/homelab"
+    local host_mirror="${PATH_EXTENSION_CONFIG}/mirror/host/opt/homelab"
     [[ ! -d "$host_mirror" ]] && return 0  # no host mirror yet — skip silently
     cp "$FILE_OBSERVER_LEADER_HOMELAB_CONF"      "${host_mirror}/homelab.conf"
     cp "$FILE_OBSERVER_LEADER_HOMELAB_FUNCTIONS" "${host_mirror}/homelab_functions.sh"

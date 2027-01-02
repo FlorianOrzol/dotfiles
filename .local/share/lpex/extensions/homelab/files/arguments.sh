@@ -33,7 +33,7 @@ function arguments {
         --option-cmd "
             { get_hosts    | awk '{print \$1}';
               get_observers | awk '{print \$1}';
-              find '${PATH_EXTENSION_DATA}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null \
+              find '${PATH_EXTENSION_CONFIG}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null \
                 | while IFS= read -r d; do
                     subtype=\$(basename \"\$(dirname \"\$d\")\")
                     name=\$(basename \"\$d\")
@@ -48,7 +48,7 @@ function arguments {
         --option-cmd "
             { get_hosts    | awk '{print \$1}';
               get_observers | awk '{print \$1}';
-              find '${PATH_EXTENSION_DATA}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null \
+              find '${PATH_EXTENSION_CONFIG}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null \
                 | while IFS= read -r d; do
                     subtype=\$(basename \"\$(dirname \"\$d\")\")
                     name=\$(basename \"\$d\")
@@ -60,21 +60,21 @@ function arguments {
     arg_value @delete \
         --description "Local mirror path(s) to delete (on device and in mirror)" \
         --multi \
-        --option-cmd "find '${PATH_EXTENSION_DATA}/mirror' -mindepth 3 2>/dev/null | sort"
+        --option-cmd "find '${PATH_EXTENSION_CONFIG}/mirror' -mindepth 3 2>/dev/null | sort"
 
     # Mirror path to rename — completion lists all existing local mirror entries.
     arg_value @rename \
         --description "Local mirror path to rename (on device and in mirror)" \
-        --option-cmd "find '${PATH_EXTENSION_DATA}/mirror' -mindepth 3 2>/dev/null | sort"
+        --option-cmd "find '${PATH_EXTENSION_CONFIG}/mirror' -mindepth 3 2>/dev/null | sort"
 
     # Mirror directory to open — unified types (host, observer) are listed directly,
     # client types scan their per-device subdirectories.
     arg_value @goto \
         --description "Device mirror directory to open in terminal" \
         --option-cmd "
-            { echo '${PATH_EXTENSION_DATA}/mirror/host';
-              echo '${PATH_EXTENSION_DATA}/mirror/observer';
-              find '${PATH_EXTENSION_DATA}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null; } \
+            { echo '${PATH_EXTENSION_CONFIG}/mirror/host';
+              echo '${PATH_EXTENSION_CONFIG}/mirror/observer';
+              find '${PATH_EXTENSION_CONFIG}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null; } \
             | sort"
 
     # 2. --- Options ----------------------------------------------------------

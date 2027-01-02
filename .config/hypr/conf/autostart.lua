@@ -21,7 +21,7 @@ local vd = require("vd")
 -- ==============================================================================
 
 -- Working directory and command of the Claude Code session started at login.
-local PATH_CLAUDE_PROJECT = "/home/florian/Dokumente/manuals"
+local PATH_CLAUDE_PROJECT = "/home/florian/ai-manuals"
 local CMD_CLAUDE          = "/home/florian/.local/bin/claude --remote-control manuals"
 
 -- Desktop decoration, stored next to this configuration.

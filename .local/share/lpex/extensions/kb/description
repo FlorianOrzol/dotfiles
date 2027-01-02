@@ -9,6 +9,6 @@ Personal knowledge base — Markdown notes, fzf browser with preview.
   kb search <text…>          full text search in the browser
   kb list                    all entries with titles
 
-Entries: ~/.local/state/lpex/data/kb/<topic>/<name>.md (backed up with the private state repo).
+Entries: ~/.local/share/lpex/data/kb/<topic>/<name>.md (saved by 'lpex arch backup', not in Git).
 Never store passwords or tokens here — note the Vaultwarden entry instead,
 e.g. rbw get 'client - forgejo' --field mgit-token

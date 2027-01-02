@@ -29,7 +29,7 @@
 # inside a function, plain declarations would turn local there.
 # ==============================================================================
 function _shelly_globals {
-    declare -g FILE_SHELLY_DB="${PATH_EXTENSION_DATA:-$HOME/.local/state/lpex/data/shelly}/shelly.db"   # inventory
+    declare -g FILE_SHELLY_DB="${PATH_EXTENSION_DATA:-$HOME/.local/share/lpex/data/shelly}/shelly.db"   # inventory
     declare -g TABLE_SHELLY="devices"                       # one row per device
     declare -g TIMEOUT_SHELLY_HTTP=3                        # seconds per HTTP request
     declare -g COUNT_SHELLY_PARALLEL=64                     # parallel requests for scan/list

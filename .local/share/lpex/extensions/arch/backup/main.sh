@@ -17,17 +17,16 @@ COUNT_BACKUP_ARCHIVES_KEEP=7                                                # on
 
 # Relative to the home, missing entries are skipped
 PATHS_BACKUP_HOME=(
-    "Dokumente" ".local/share/lpex" ".local/state/lpex"
+    "Dokumente" "ai-manuals" ".config/lpex" ".local/share/lpex" ".local/state/lpex"
     ".config/hypr" ".config/fish" ".config/kitty" ".config/alacritty" ".config/nvim"
     ".config/ranger" ".config/waybar" ".config/tmux" ".config/btop" ".config/systemd"
     ".config/environment.d" ".config/mimeapps.list"
-    ".claude/projects/-home-florian-Dokumente-manuals/memory"
+    ".claude/projects/-home-florian-ai-manuals/memory"
 )
 # Readable without root
 PATHS_BACKUP_SYSTEM=("etc/fstab" "etc/pacman.conf" "etc/pacman.d/hooks" "etc/mkinitcpio.conf")
-# Secrets never leave this PC; mgit repositories have their own remotes
-PATTERNS_BACKUP_EXCLUDE=("id_rsa*" "id_ed25519*" "id_ecdsa*" "*.pem" "*.key"
-    ".local/state/lpex/data/ai/config.conf" ".local/state/lpex/data/mgit")
+# Only key files stay out; API keys and the mgit repositories are saved on purpose (2027-01-02)
+PATTERNS_BACKUP_EXCLUDE=("id_rsa*" "id_ed25519*" "id_ecdsa*" "*.pem" "*.key")
 
 # ==============================================================================
 # --- Script Internals ---
@@ -60,10 +59,10 @@ function _backup_run {
     for path in "${PATHS_BACKUP_SYSTEM[@]}"; do [[ -r "/${path}" ]] && paths_system+=("$path"); done
     for pattern in "${PATTERNS_BACKUP_EXCLUDE[@]}"; do args_exclude+=("--exclude=${pattern}"); done
 
-    # Part of the lpex data folder, so it ends up in the archive
+    # Part of the lpex config folder, so it ends up in the archive
     # (the path is only known here, not yet while this file is sourced)
-    mkdir -p "$PATH_ARCH_DATA"
-    pacman -Qqe > "${PATH_ARCH_DATA}/packages_explicit.txt" \
+    mkdir -p "$PATH_ARCH_CONFIG"
+    pacman -Qqe > "${PATH_ARCH_CONFIG}/packages_explicit.txt" \
         || { ERROR "The package list could not be written."; return 1; }
 
     file_tmp=$(mktemp)

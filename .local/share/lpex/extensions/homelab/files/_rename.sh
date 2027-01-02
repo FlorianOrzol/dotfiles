@@ -101,9 +101,9 @@ function action_rename {
     mirror_type_dir=$(get_client_mirror_dir "$type")
     local mirror_base
     if _is_unified_mirror_type "$type"; then
-        mirror_base="${PATH_EXTENSION_DATA}/mirror/${mirror_type_dir}"  # shared mirror, no device subdir
+        mirror_base="${PATH_EXTENSION_CONFIG}/mirror/${mirror_type_dir}"  # shared mirror, no device subdir
     else
-        mirror_base="${PATH_EXTENSION_DATA}/mirror/${mirror_type_dir}/${device}"
+        mirror_base="${PATH_EXTENSION_CONFIG}/mirror/${mirror_type_dir}/${device}"
     fi
     local new_local_path="${mirror_base}${new_remote_path}"
 

@@ -119,7 +119,7 @@ function _init_dirs {
 function _init_scripts {
     local device="$1" host_ip="$2" proxy_ip="$3" proxy_user="$4"
     # Unified host mirror — all hosts share the same scripts, no per-device subdirectory.
-    local mirror_path="${PATH_EXTENSION_DATA}/mirror/host"
+    local mirror_path="${PATH_EXTENSION_CONFIG}/mirror/host"
 
     INFO "[${device}] Step 3/6 — Deploying scripts from mirror..."
 
@@ -166,7 +166,7 @@ function _init_node_name {
 # ==============================================================================
 function _init_conf {
     local device="$1"
-    local conf_local="${PATH_EXTENSION_DATA}/config.conf"  # local homelab.conf (desktop copy)
+    local conf_local="${PATH_EXTENSION_CONFIG}/config.conf"  # local homelab.conf (desktop copy)
     local ip user
 
     INFO "[${device}] Step 5/6 — Deploying homelab.conf..."

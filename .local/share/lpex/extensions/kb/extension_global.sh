@@ -21,7 +21,7 @@
 # inside a function, plain declarations would turn local there.
 # ==============================================================================
 function _kb_globals {
-    declare -g PATH_KB_DATA="${PATH_EXTENSION_DATA:-$HOME/.local/state/lpex/data/kb}"  # one <topic>/<name>.md per entry
+    declare -g PATH_KB_DATA="${PATH_EXTENSION_DATA:-$HOME/.local/share/lpex/data/kb}"  # one <topic>/<name>.md per entry
     declare -g CMD_KB_EDITOR="nvim"                     # editor for new and existing entries
     declare -g CMD_KB_VIEWER="glow"                     # Markdown renderer for preview and view
     declare -g CMD_KB_PAGER="bat"                       # raw view with line highlight (search hits)

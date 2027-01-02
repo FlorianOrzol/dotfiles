@@ -10,4 +10,4 @@ Claude Code in CT 30100 — main session (tmux), status, logs, restart, update.
 
   Detach from tmux: Ctrl+b, then d — claude keeps running.
   Same session in the app / claude.ai/code: environment "homelab".
-  Docs: ~/Dokumente/manuals/homelab/5_9_Clients_Claude*.md
+  Docs: ~/ai-manuals/homelab/5_9_Clients_Claude*.md

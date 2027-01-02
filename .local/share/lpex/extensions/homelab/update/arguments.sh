@@ -60,7 +60,7 @@ function arguments {
         --option-cmd "
             { get_hosts    | awk '{print \$1}';
               get_observers | awk '{print \$1}';
-              find '${PATH_EXTENSION_DATA}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null \
+              find '${PATH_EXTENSION_CONFIG}/mirror/client' -mindepth 2 -maxdepth 2 -type d 2>/dev/null \
                 | while IFS= read -r d; do
                     subtype=\$(basename \"\$(dirname \"\$d\")\")
                     name=\$(basename \"\$d\")
